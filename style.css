@@ -1,0 +1,93 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+}
+
+main {
+  padding: 1rem;
+}
+
+.viwe-1 {
+  padding-top: 5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+.viwe-1 .top {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+.viwe-1 .top h1 {
+  font-size: 2.5rem;
+}
+.viwe-1 .top h1 span {
+  opacity: 0.6;
+}
+.viwe-1 .bottom {
+  width: 100%;
+  aspect-ratio: 1/1;
+  max-height: 20rem;
+}
+.viwe-1 .bottom .images {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  grid-template-areas: "a a b b" "a a b b" "a a b b" "a a b b" "a a b b" "a a c c" "a a c c" "a a c c";
+  gap: 2rem;
+  max-height: 30rem;
+}
+.viwe-1 .bottom .images img {
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border-radius: 1rem;
+}
+.viwe-1 .bottom .images .img-a {
+  grid-area: a;
+}
+.viwe-1 .bottom .images .img-b {
+  grid-area: b;
+  aspect-ratio: 3/4;
+}
+.viwe-1 .bottom .images .img-c {
+  grid-area: c;
+  aspect-ratio: 16/9;
+}
+
+@media (min-width: 1020px) {
+  main {
+    padding: 3rem;
+  }
+  .viwe-1 {
+    flex-direction: row;
+    gap: 3rem;
+  }
+  .viwe-1 .top {
+    width: 50%;
+  }
+  .viwe-1 .top h1 {
+    font-size: 7rem;
+  }
+  .viwe-1 .top p {
+    font-size: 1.3rem;
+    opacity: 0.9;
+  }
+  .viwe-1 .bottom {
+    width: 50%;
+    aspect-ratio: 1/1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .viwe-1 .bottom .images {
+    grid-template-areas: ". . b b" "a a b b" "a a b b" "a a b b" "a a b b" "a a c c" "a a c c" ". . c c";
+  }
+}/*# sourceMappingURL=style.css.map */
